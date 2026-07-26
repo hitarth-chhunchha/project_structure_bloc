@@ -1,0 +1,37 @@
+{
+  "@@locale": "en",
+  "appName": "App Name",
+  "welcome": "Welcome, {name}",
+  "@welcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+    "noInternetAvailable": "No Internet Available",
+      "pleaseConnectInternet": "Please connect to an internet connection to continue using the application.",
+      "retry": "Retry",
+        "pleaseEnter": "Please enter {fieldName}",
+        "@pleaseEnter": {
+          "placeholders": {
+            "fieldName": {
+              "type": "String"
+            }
+          }
+        },
+        "pleaseSelect": "Please select {fieldName}",
+        "@pleaseSelect": {
+          "placeholders": {
+            "fieldName": {
+              "type": "String"
+            }
+          }
+        },
+          "sessionExpiredMsg": "Your session has expired or authentication failed. Please log in again to continue.",
+  "error": "Something went wrong",
+  "notifications": "Notifications",
+  "noNotificationsYet": "No Notifications Yet",
+  "noNotificationsMsg": "You have no notifications at the moment. Check back later!",
+  "markAllAsRead": "Mark all as read"
+}
